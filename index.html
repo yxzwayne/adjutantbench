@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="AdjutantBench: a test of whether an AI agent can bring a StarCraft II portrait to life. GPT-5.6 Sol and GPT-6 Astra, side by side.">
+  <title>AdjutantBench</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <main>
+      <section class="intro" aria-labelledby="title">
+        <h1 id="title"><span>Introducing</span> AdjutantBench<span class="period">.</span></h1>
+        <p class="lede">One StarCraft II installation. A few reference clips.<br class="desktop-break"> How much can your agent bring the Adjutant to life?</p>
+      </section>
+      <section class="comparison" aria-label="GPT-5.6 Sol and GPT-6 Astra portrait comparison">
+        <figure>
+          <figcaption><div><span class="stage">Before</span><h2 class="model-name">GPT-5.6 Sol</h2></div></figcaption>
+          <div class="portrait"><video id="before" muted loop playsinline preload="auto" poster="media/gpt-5.6.jpg" aria-label="Original portrait developed with GPT-5.6 Sol"><source src="media/gpt-5.6.mp4" type="video/mp4"></video></div>
+        </figure>
+        <figure>
+          <figcaption><div><span class="stage">After</span><h2 class="model-name">GPT-6 Astra</h2></div></figcaption>
+          <div class="portrait"><video id="after" muted loop playsinline preload="auto" poster="media/astra.jpg" aria-label="Refined portrait after GPT-6 Astra continued the project"><source src="media/astra.mp4" type="video/mp4"></video></div>
+        </figure>
+      </section>
+      <div class="playback" role="group" aria-label="Control both portrait videos">
+        <button id="toggle" type="button">Play loops</button>
+        <button id="restart" type="button">Restart together <span aria-hidden="true">↺</span></button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section class="footnote" aria-label="About this comparison">
+        <p class="premise">The benchmark began as “can you fix the portrait?”<br>Several Blender renders later, here we are.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
